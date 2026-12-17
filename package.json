@@ -27,7 +27,7 @@
     "lint:openapi": "redocly lint --format=github-actions openapi/openapi.json"
   },
   "devDependencies": {
-    "@redocly/cli": "^2.91.0",
+    "@redocly/cli": "^2.92.0",
     "@semantic-release/commit-analyzer": "^13.0.0",
     "@semantic-release/release-notes-generator": "^15.0.0",
     "semantic-release": "^26.0.2",
